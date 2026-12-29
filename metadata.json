@@ -1,0 +1,6 @@
+{
+  "name": "Prism Deep Research Observatory",
+  "description": "Deep research studio refracting multiple realities, quantum entanglement, and the mathematics and physics of imagination across orthogonal Prism facets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
